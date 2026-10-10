@@ -16,6 +16,16 @@ Ranco's personal Shadowrocket rules
 
 **使用须知：** 配置文件中的 `PROXY` 为策略占位符，请按实际使用的策略与节点组合调整，以确保相关分流规则正常生效。
 
+### 致谢
+
+本配置的形成与完善，得益于以下开源项目所提供的规则资源及长期维护工作。谨向相关项目的维护者与贡献者致以诚挚谢意。
+
+- [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)
+- [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat)
+- [VPSDance/ai-proxy-rules](https://github.com/VPSDance/ai-proxy-rules)
+- [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules)
+- [toneywhitez/zkeen_rules](https://github.com/toneywhitez/zkeen_rules)
+
 ---
 
 ## About
@@ -27,3 +37,13 @@ The rules incorporated herein have been progressively collected, evaluated, and 
 This repository serves solely as a public archive of a personal configuration and is not intended to provide a universally applicable or general-purpose solution.
 
 **Usage Notice:** `PROXY` in the configuration file is a policy placeholder; adjust it to your actual policies and nodes so the routing rules work as intended.
+
+### Acknowledgements
+
+The development and refinement of this configuration have benefited from the rule resources and continued maintenance efforts of the following open-source projects. Sincere appreciation is extended to their respective maintainers and contributors.
+
+- [blackmatrix7/ios_rule_script](https://github.com/blackmatrix7/ios_rule_script)
+- [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat)
+- [VPSDance/ai-proxy-rules](https://github.com/VPSDance/ai-proxy-rules)
+- [Loyalsoldier/surge-rules](https://github.com/Loyalsoldier/surge-rules)
+- [toneywhitez/zkeen_rules](https://github.com/toneywhitez/zkeen_rules)
