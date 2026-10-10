@@ -1,7 +1,22 @@
 # ranco-shadowrocket-rules
+
 Ranco's personal Shadowrocket rules
 
-# About
+---
+
+## 说明
+
+本仓库所收录的 Shadowrocket 配置文件，系为满足个人长期使用需求而持续维护的私人配置，现托管于 GitHub，以提供稳定、可追溯的备份与版本存档。
+
+配置中的各项规则均源于长期使用过程中持续进行的搜集、筛选与整合，其组织方式及分流策略均以个人实际需求为依据。
+
+本项目仅作为个人配置的公开存档，不以通用性或广泛适用性为维护目标。
+
+**使用须知：** 配置文件中的 `PROXY` 为策略占位符，请按实际使用的策略与节点组合调整，以确保相关分流规则正常生效。
+
+---
+
+## About
 
 The Shadowrocket configuration maintained in this repository is a personal configuration developed and refined over an extended period to accommodate individual usage requirements. It is hosted on GitHub to provide a stable, traceable backup and a versioned archive.
 
@@ -9,4 +24,4 @@ The rules incorporated herein have been progressively collected, evaluated, and 
 
 This repository serves solely as a public archive of a personal configuration and is not intended to provide a universally applicable or general-purpose solution.
 
-Usage Notice: `PROXY` in the configuration file is a policy placeholder; adjust it to your actual policies and nodes so the routing rules work as intended.
+**Usage Notice:** `PROXY` in the configuration file is a policy placeholder; adjust it to your actual policies and nodes so the routing rules work as intended.
