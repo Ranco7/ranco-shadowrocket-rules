@@ -14,8 +14,6 @@ Ranco's personal Shadowrocket rules
 
 本项目仅作为个人配置的公开存档，不以通用性或广泛适用性为维护目标。
 
-**使用须知：** 配置文件中的 `PROXY` 为策略占位符，请按实际使用的策略与节点组合调整，以确保相关分流规则正常生效。
-
 ### 致谢
 
 本配置的形成与完善，得益于以下开源项目所提供的规则资源及长期维护工作。谨向相关项目的维护者与贡献者致以诚挚谢意。
@@ -35,8 +33,6 @@ The Shadowrocket configuration maintained in this repository is a personal confi
 The rules incorporated herein have been progressively collected, evaluated, and consolidated through long-term practical use. Their organization and routing policies are determined by the specific requirements of the maintainer.
 
 This repository serves solely as a public archive of a personal configuration and is not intended to provide a universally applicable or general-purpose solution.
-
-**Usage Notice:** `PROXY` in the configuration file is a policy placeholder; adjust it to your actual policies and nodes so the routing rules work as intended.
 
 ### Acknowledgements
 
