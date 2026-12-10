@@ -2,7 +2,7 @@
 
 DOMAIN-SUFFIX,ytimg.com
 DOMAIN-SUFFIX,ggpht.com
-DOMAIN-SUFFIX,youtube.com
+DOMAIN,youtube.com
 DOMAIN,lh3.googleusercontent.com
 DOMAIN,youtubei.googleapis.com
 DOMAIN-SUFFIX,youtu.be
